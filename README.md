@@ -15,7 +15,7 @@ namespace QuocThinh
     {
         static void Main(string[] args)
         {
-            string Name = "Nguyễn Quốc Thịnh";
+            string Name = "Nguyễn Văn Quốc Thịnh";
             string Age = "2005";
             string Gender = "Male";
             string Email = "nvqthinh180805@gmail.com";
