@@ -1,4 +1,4 @@
-# <p align="center" color="red">Nguyễn Quốc Thịnh</p>
+# <p align="center" color="red">Nguyễn Văn Quốc Thịnh</p>
 
 <p align="center">
     <a href="https://github.com/quocthinh205">
@@ -18,9 +18,9 @@ namespace QuocThinh
             string Name = "Nguyễn Quốc Thịnh";
             string Age = "2005";
             string Gender = "Male";
-            string Email = "your-email@gmail.com";
+            string Email = "nvqthinh180805@gmail.com";
             string Address = "Việt Nam";
-            string University = "Your University";
+            string University = "Ho Chi Minh City Open University";
             string Skills = "C++, C#, Java, Dart, Python, HTML, JavaScript";
             string FamousQuotes = "Chỉ có sự thành công mới định nghĩa mày là ai!";
         }
